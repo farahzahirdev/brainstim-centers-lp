@@ -292,7 +292,7 @@ export const SERVICES = [
     ],
     facts: [
       { label: "Session", value: "About 30 min" },
-      { label: "Course", value: "5 a week, 6 weeks" },
+      { label: "Course", value: "36 over 8 to 9 weeks" },
       { label: "Anesthesia", value: "None" },
     ],
     coverage: {
@@ -310,7 +310,7 @@ export const SERVICES = [
     badge: "5-day course",
     eyebrow: "If you need relief sooner",
     description:
-      "A concentrated schedule: ten short sessions a day for five days, instead of one session a day over six weeks or more. It isn’t right for everyone, and we’ll talk through whether it fits you.",
+      "A concentrated schedule: ten short sessions a day for five days, instead of 36 treatments spread over eight to nine weeks. It isn’t right for everyone, and we’ll talk through whether it fits you.",
     points: [
       "Fifty short sessions in a single week",
       "Rest, read or step out between sessions",
@@ -448,7 +448,7 @@ export const FAQS = [
   },
   {
     q: "How long does a course of treatment take?",
-    a: "Typically five sessions a week for about six weeks, or as your provider prescribes. For some people an accelerated schedule is an option: ten short sessions a day for five days. Accelerated TMS isn’t currently accepted by insurance, so it is paid out of pocket. It isn’t right for everyone, and we’ll talk through whether it fits you.",
+    a: "A standard course is 36 treatments over eight to nine weeks, or as your provider prescribes. For some people an accelerated schedule is an option: ten short sessions a day for five days. Accelerated TMS isn’t currently accepted by insurance, so it is paid out of pocket. It isn’t right for everyone, and we’ll talk through whether it fits you.",
   },
   {
     q: "Are there side effects or risks?",
